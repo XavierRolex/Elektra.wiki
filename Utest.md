@@ -1,1 +1,0 @@
-*[SRS] (https://github.com/XavierRolex/Elektra/blob/main/Elektra%20SRS.pdf)
