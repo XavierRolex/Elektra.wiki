@@ -1,1 +1,1 @@
-[**SRS**](https://github.com/XavierRolex/Elektra/blob/main/Resources/Elektra%20SRS.pdf)
+#000000 [**SRS**](https://github.com/XavierRolex/Elektra/blob/main/Resources/Elektra%20SRS.pdf)
