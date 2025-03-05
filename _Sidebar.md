@@ -1,7 +1,5 @@
-
-
 ## 📂 Documentation
-- [Coding Standard](Coding-Standard)
+- [Coding Standard](https://github.com/XavierRolex/Elektra/blob/main/Resources/Coding_Standard.pdf)
 - [Sphinx Documentation Tool](Sphinx-Documentation-Tool)
 [![Take a Look](https://png.pngtree.com/png-vector/20230414/ourmid/pngtree-watch-now-button-vector-in-flat-style-on-transparent-background-png-image_6704362.png))](Coding-Standard)
 ## 🛠 Development
