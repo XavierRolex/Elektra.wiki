@@ -4,8 +4,10 @@
 )](https://github.com/XavierRolex/Elektra/blob/main/Resources/Coding_Standard.pdf)
   
 - [Sphinx Documentation Tool](https://github.com/XavierRolex/Elektra/blob/main/Resources/Documentation%20tool.pdf)  
-  [![Take a Look](https://png.pngtree.com/png-vector/20230414/ourmid/pngtree-watch-now-button-vector-in-flat-style-on-transparent-background-png-image_6704362.png)](https://github.com/XavierRolex/Elektra/blob/main/Resources/Documentation%20tool.pdf)
+  [![Take a Look](https://github.com/JU-High-Fives/Product-Management-System/raw/main/resources/Take_a_look_now.png)
+)](https://github.com/XavierRolex/Elektra/blob/main/Resources/Documentation%20tool.pdf)
 
 ## 🛠 Development
 - [SRS](https://github.com/XavierRolex/Elektra/blob/main/Resources/SRS.pdf)  
-  [![Take a Look](https://png.pngtree.com/png-vector/20230414/ourmid/pngtree-watch-now-button-vector-in-flat-style-on-transparent-background-png-image_6704362.png)](https://github.com/XavierRolex/Elektra/blob/main/Resources/SRS.pdf)
+  [![Take a Look](https://github.com/JU-High-Fives/Product-Management-System/raw/main/resources/Take_a_look_now.png)
+)](https://github.com/XavierRolex/Elektra/blob/main/Resources/SRS.pdf)
