@@ -1,0 +1,38 @@
+
+📝 (SRS) Meeting Minutes 2
+📅 Meeting Details
+Date: 03 March 2025
+Start Time: 2:00 AM
+End Time: 5:20 AM
+Location: University
+📌 Attendees
+Nova (Meeting Chair & Notetaker)
+Israt
+Sajed
+Nayon
+Nafis
+
+📜 Agenda
+Documentation tool
+Finalizing the coding standard and framework
+
+✅ Key Decisions
+Programming Language: Python
+Framework: Django
+Research about Documentation tool and Coding standard divided among team members.
+
+🚀 Action Items
+Project Management:
+Trello board created for task tracking
+
+Task Assignments:
+Documentation tool: Nova
+, Israt & Nayon
+Coding standard : Nafis & Sajed
+
+📅 Next Meeting
+Date: 05 March 2025
+Time: 10:00 PM
+Objectives:
+Review the documentation tool and coding standard to finalize
+
