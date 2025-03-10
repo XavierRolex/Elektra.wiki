@@ -43,7 +43,7 @@ Research about Documentation tool, installation of sphinx and Coding standard di
 
 🚀 Action Items
 
-Project Management:
+♦ Project Management:
 
 Trello board created for task tracking.
 
