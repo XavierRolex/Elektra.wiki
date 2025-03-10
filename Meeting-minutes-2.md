@@ -26,6 +26,7 @@ Research about Documentation tool, installation of sphinx and Coding standard di
 🚀 Action Items
 Project Management:
 Trello board created for task tracking
+
 Discord used for discussion and file sharing
 
 Task Assignments:
