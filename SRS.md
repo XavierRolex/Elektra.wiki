@@ -12,7 +12,7 @@ Nafis Anzum, Sajed Junaid, Moeen Huda, Sadia Khan Nova, Farhadul Hasan Nayon, Is
 ## 1. Introduction  
 
 ### 1.1 Purpose  
-Elektra aims to provide fashion-conscious consumers with an accessible, trendy, and convenient shopping platform. It serves both customers looking for stylish clothing and business owners who want to expand their brand reach online.  
+Elektra aims to provide fashion-conscious consumers with an accessible, trendy, and convenient shopping platform. It serves customers looking for stylish clothing and business owners wanting to expand their brand reach online.  
 
 ### 1.2 Intended Audience  
 #### 1.2.1 Administrators  
@@ -22,7 +22,7 @@ Elektra aims to provide fashion-conscious consumers with an accessible, trendy, 
 - The SRS provides detailed information about the business logic, user interactions, and functional specifications, aiding BAs in their analysis and documentation.  
 
 #### 1.2.3 Project Managers (PMs)  
-- Project managers use the SRS to understand the scope of the project, user needs, and constraints. They ensure that the project aligns with user expectations and oversee that the development process meets the specified requirements.  
+- Project managers use the SRS to understand the scope of the project, user needs, and constraints. They ensure that the project meets user expectations and that the development process meets the specified requirements.  
 
 #### 1.2.4 Developers  
 - Developers refer to the SRS to understand required functionalities, user interactions, and constraints to guide the development process.  
@@ -36,7 +36,7 @@ Elektra aims to provide fashion-conscious consumers with an accessible, trendy, 
 #### 1.2.7 Testers  
 - Testers utilize the SRS to create test scenarios and validate expected system behaviors. They ensure that the system meets the specified functional and non-functional requirements.  
 
-By tailoring information to each group's specific needs, the SRS aims to foster a shared understanding among the diverse stakeholders involved in the development and utilization of the selling and buying system.  
+The SRS aims to foster a shared understanding among the diverse stakeholders involved in developing and utilizing the selling and buying system by tailoring information to each group's specific groups.  
 
 ### 1.3 Intended Use  
 #### 1.3.1 Customers  
@@ -157,9 +157,9 @@ By tailoring information to each group's specific needs, the SRS aims to foster 
 **As a user,** I want to log into my account using my credentials to access my profile and check my order history.
 
 **Confirmation:**  
-- User can log in by using their Email & password.
+- User can log in by using their email & password.
 
-**Failure Conditions:**
+**FaiemailConditions:**
 - If the email/password is incorrect.
 
 ##### 3.1.2 Register New User
@@ -171,15 +171,13 @@ By tailoring information to each group's specific needs, the SRS aims to foster 
 - The user will receive a verification mail before activation.
 
 **Failure Conditions:**
-- Register fails if the email has been registered into another account.
+- Register fails if the email has been registered to another account.
 - Register fails if the password is weak.
 
 ##### 3.1.3 Shop Item Management  
-**As an admin,** I want to add, update, and delete items so that I can maintain the store’s inventory.
-
-**Confirmation:**
+**As an admin,** I want to add, update, and delete items so that I can maintain thestore'ssinventstore's*Confirmationn:**
 - Admin can create new product listings with images and descriptions.
-- The admin can update existing items’ prices, quantities, images, or descriptions.
+- The admin can update existing items' prices, items, images, or descriptions.
 
 **Failure Conditions:**
 - Update fails if mandatory fields are missing.
@@ -211,58 +209,58 @@ By tailoring information to each group's specific needs, the SRS aims to foster 
 - Users can add multiple items to the cart.
 
 **Failure Conditions:**
-- Items can’t be added to the cart if they are out of stock.
+- Itemscan'tt be added to the cart if they are out of stock.
 
 ##### 3.1.7 Cart Management
-**As a user (shopper),** I want to be able to edit or remove items in my shopping cart, so that I can update the cart if I change my mind.
+**As a user (shopper),** I want to be able to edit or remove items in my shopping cart so that I can update the cart if I change my mind.
 
 **Acceptance Criteria:**  
 - **Scenario: Remove item**  
-  Since I have decided I no longer want to order a specific item, then I will click the remove item button in the cart.
+  Since I have decided to order a specific item no longer, I will click the remove item button in the cart.
 - **Scenario: Add more of the same item**  
   When I want to order more than one of the same item, then I will click the plus icon on the item. The quantity of the item will increase.  
 
 ##### 3.1.8 Add Item Reviews
-**As a user (shopper),** I want to leave reviews for products that I have purchased, so that others can see what I thought of it.
+**As a user (shopper),** I want to leave reviews for purchased products so that others can see what I thought of them.
 
 **Confirmation:**
-- Customers can leave a text review along with a rating on products they ordered.
+- Customers can leave a text review and a rating on ordered products.
 
 **Failure:**
-- Review cannot be posted if the item was not ordered by the user.
+- Review cannot be posted if the user did not order the item.
 
 ##### 3.1.9 Checkout and Payment Processing
-**As a user (shopper),** I want to check out all the products in my cart securely, so that I can be assured that I will receive my order.
+**As a user (shopper),** I want to check out all the products in my cart securely so that I can be assured that I will receive my order.
 
 **Confirmation:**
-- The payment has been confirmed and the order has been placed to the correct address.
+- The payment has been confirmed, and the order was placed at the correct address.
 
 **Failure:**  
-- The user’s payment could not be completed and the order could not be placed.
+- The user's payments were not completed, and the order could not be placed.
 
 ##### 3.1.10 Order Tracking
-**As a user (shopper and admin),** I want to track the current location and progress of an order, so that I know when it will reach.
+**As a user (shopper and admin),** I want to track an order's current location and progress so that I know when it will arrive.
 
 **Acceptance Criteria:**  
 - **Scenario: Customer checking order progress**  
-  I want to see where my parcel is now, also I would like to know how long it will take to arrive at my address.
+  I want to see where my parcel is now, and I would also like to know how long it will take to arrive at my address.
 - **Scenario: Admin wants to track orders**  
   I want to monitor the progress of all the active orders.
 
 ##### 3.1.11 Order Cancellation
-**As a user (shopper),** I want to have the choice of canceling my order before it is shipped, so that I can get a refund if needed.
+**As a user (shopper),** I want to have the choice of canceling my order before it is shipped so that I can get a refund if needed.
 
 **Confirmation:**
-- The order has been successfully canceled and a refund is issued in the amount of the order.
+- The order has been successfully canceled, and a refund has been issued for the order amount.
 
 **Failure:**
-- The order could not be canceled as it has already been shipped and is on the way or has already arrived.
+- The order could not be canceled as it has already been shipped and is on the way or has arrived.
 
 ##### 3.1.12 Customer Support
-**As a user (shopper),** I want customer support from a representative, so that I can get help with any issues I face with purchases.
+**As a user (shopper),** I want customer support from a representative so that I can get help with any issues I face with purchases.
 
 **Acceptance Criteria:**
-- **Scenario:** I am facing some issues while trying to order an item, so I want assistance from someone either via live chat or through a call.
+** Scenario:** I am having some problems while trying to order an item so that I would like help via live chat or a call.
 
 ---
 
@@ -270,18 +268,16 @@ By tailoring information to each group's specific needs, the SRS aims to foster 
 
 ##### 3.2.1 Performance Requirements
 - The website must load in under 3 seconds.
-- System must support at least 300 users without any performance issues.
+The system must support at least 300 users without any performance issues.
 
 ##### 3.2.2 Safety Requirements
 - The system must backup data every 24 hours.
-- User financial data must not be saved in the website's database.
-
-##### 3.2.3 Security Requirements
+- User financial data must not be saved in thewebsite'ssdatawebsite's s### 3.2.3 Security Requirements
 - Website must use password protection and multi-factor authentication for all user accounts.
 - Sensitive user data such as personal information and payment details must be encrypted for storage.
 
 ##### 3.2.4 Website Quality Requirements
-- The user interface should be easy to use and understand for all users.
+- The user interface should be easy to use and understand.
 - The website should be responsive so it can function on all platforms.
 - The codebase for the site should be modular and standardized for easy maintenance during future updates.
 
