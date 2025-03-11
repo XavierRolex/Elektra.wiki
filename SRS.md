@@ -149,7 +149,7 @@ The SRS aims to foster a shared understanding among the diverse stakeholders inv
 
 ---
 
-## 2. Requirements  
+## 3. Requirements  
 
 #### 3.1 Functional Requirements
 
