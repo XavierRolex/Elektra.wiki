@@ -175,7 +175,9 @@ The SRS aims to foster a shared understanding among the diverse stakeholders inv
 - Register fails if the password is weak.
 
 ##### 3.1.3 Shop Item Management  
-**As an admin,** I want to add, update, and delete items so that I can maintain thestore'ssinventstore's*Confirmationn:**
+**As an admin,** I want to add, update, and delete items to maintain the store's inventory.
+
+**Confirmation:**
 - Admin can create new product listings with images and descriptions.
 - The admin can update existing items' prices, items, images, or descriptions.
 
@@ -183,7 +185,7 @@ The SRS aims to foster a shared understanding among the diverse stakeholders inv
 - Update fails if mandatory fields are missing.
 
 ##### 3.1.4 Search Items
-**As a user,** I want to search items using keywords so that I can find my products on the fly.
+**As a user,** I want to search items using keywords to find my products on the fly.
 
 **Confirmation:**
 - Display search results based on the keyword.
