@@ -12,3 +12,8 @@
 * Yesterday: Worked on Scrum Planning and designed a logo for the website.
 * Today: Focused on GitHub branching and learning how to connect Django in VS Code.
 * Challenges: Connecting Django in VS Code from my own branch is still a bit challenging, but I'm working on improving it. 
+
+## **Nova Khan**
+* Yesterday: I worked on Scrum Planning.
+* Today: I managed to branching link with GitHub and VS.
+* Challenges: Putting the right commands on the terminals were a bit challenging.
