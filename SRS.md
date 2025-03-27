@@ -174,7 +174,7 @@ The SRS aims to foster a shared understanding among the diverse stakeholders inv
 - Register fails if the email has been registered to another account.
 - Register fails if the password is weak.
 
-##### 3.1.3 Shop Item Management  
+##### 3.1.3 Product Management  
 **As an admin,** I want to add, update, and delete items to maintain the store's inventory.
 
 **Confirmation:**
