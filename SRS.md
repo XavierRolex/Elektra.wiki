@@ -194,12 +194,11 @@ The SRS aims to foster a shared understanding among the diverse stakeholders inv
 **Failure Conditions:**
 - No results are shown if there are no matching products.
 
-##### 3.1.5 Browse Items
-**As a shopper,** I want to browse the website without logging in so that I can see what the website has to offer.
+##### 3.1.5 Category list
+**As a shopper,** These categories are often divided into subcategories for easier navigation. 
 
 **Confirmation:**
-- The user can view products, prices & descriptions.
-- Infinite scrolling is available for long pages.
+- The user can view products, names.
 
 **Failure Conditions:**
 - Browsing fails if the server is down.
